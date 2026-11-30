@@ -140,3 +140,6 @@ DOMAIN-SUFFIX, speedtest.net
 DOMAIN-SUFFIX, speedtestcustom.com
 DOMAIN-SUFFIX, ooklaserver.net
 DOMAIN-SUFFIX, ookla.com
+
+# NVIDIA App（游戏优化）
+DOMAIN, ops-gx.nvidia.com
