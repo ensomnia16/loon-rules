@@ -6,6 +6,9 @@
 #############################################
 # 全部条目统一走 surfboard.ini 的 Misc 策略组（共用一个可选节点，不单独分组）
 
+# Google TURN
+DOMAIN-SUFFIX, turns.goog
+
 # Twitter / X
 # 主站 + 短链 + 图片/视频 CDN + 广告/统计 + 开发者站点 + 直播(Periscope/Vine)
 DOMAIN-SUFFIX, twitter.com
