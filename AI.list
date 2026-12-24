@@ -30,7 +30,7 @@ DOMAIN-SUFFIX, oaistatsig.com
 DOMAIN-SUFFIX, openai.org
 
 # Apple Intelligence
-# Siri core domains (guzzoni/siri/smoot/dejavu/sequoia) are DIRECT in surfboard.ini / clash yaml, not here.
+# Siri core domains: proxy (verified 2026-12-25, DIRECT caused Siri error, global proxy worked).
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
@@ -39,6 +39,12 @@ DOMAIN-SUFFIX,gateway.icloud.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,apps.mzstatic.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN,api-siri-prod.apple.com
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,dejavu.apple.com
+DOMAIN,sequoia.apple.com
 # Siri AI / PCC admission, blind-signature issuance and relay (must proxy, same route)
 DOMAIN-SUFFIX,issuer.apple.com
 DOMAIN,ropes.apple.com
