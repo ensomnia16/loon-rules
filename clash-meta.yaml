@@ -39,6 +39,9 @@ dns:
   fake-ip-range: 198.18.0.1/16
   fake-ip-filter:
     - '*.lan'
+    - 'guzzoni.apple.com'
+    - '+.siri.apple.com'
+    - '+.cdn-apple.com'
     - '*.local'
     - '+.market.xiaomi.com'
     - 'localhost.ptlogin2.qq.com'
@@ -348,6 +351,13 @@ proxy-groups:
 # 规则 (从上到下, 先匹配先生效)
 # =============================================================================
 rules:
+  # ---- Siri 核心域名直连 + 模型 CDN 直连 (必须排在 AI 规则集之前) ----
+  - DOMAIN,guzzoni.apple.com,DIRECT
+  - DOMAIN-SUFFIX,siri.apple.com,DIRECT
+  - DOMAIN,dejavu.apple.com,DIRECT
+  - DOMAIN,sequoia.apple.com,DIRECT
+  - DOMAIN-SUFFIX,smoot.apple.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-apple.com,DIRECT
   # ---- AI 服务 (最高优先级) ----
   - RULE-SET,ai,AI
   - RULE-SET,Misc,Misc

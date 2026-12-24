@@ -2,7 +2,7 @@
 #!desc=包含上游AI规则并补充常见AI服务
 #!author=lodepuly, ensomnia16 contributors
 #!homepage=https://github.com/ensomnia16/loon-rules
-#!date=2026-11-19 22:14:00
+#!date=2026-12-25
 #############################################
 
 # Source: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/AI.list
@@ -30,18 +30,25 @@ DOMAIN-SUFFIX, oaistatsig.com
 DOMAIN-SUFFIX, openai.org
 
 # Apple Intelligence
-# Explicit Siri service namespace and production API; no broad siri keyword.
-DOMAIN-SUFFIX,siri.apple.com
-DOMAIN,api-siri-prod.apple.com
+# Siri core domains (guzzoni/siri/smoot/dejavu/sequoia) are DIRECT in surfboard.ini / clash yaml, not here.
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,gateway.icloud.com
-DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,apps.mzstatic.com
+# Siri AI / PCC admission, blind-signature issuance and relay (must proxy, same route)
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN,ropes.apple.com
+DOMAIN,privatecloudcompute.apple.com
+DOMAIN,pcc-configurations.apple.com
+DOMAIN,pcc-gateway.icloud.com
+DOMAIN,pcc-gateway.apple.com
+DOMAIN,setup.icloud.com
+DOMAIN,gsa.apple.com
+DOMAIN-SUFFIX,acsegateway.icloud.com
 
 # Apple Siri/Relay compatibility migrated from Apple-AI (no broad siri keyword)
 DOMAIN,mask-api.fe.apple-dns.net
@@ -49,7 +56,6 @@ DOMAIN,mask-api.icloud.com
 DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN,wps.apple.com
-DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,ls.apple.com
 DOMAIN-SUFFIX,mask-h2.icloud.com
