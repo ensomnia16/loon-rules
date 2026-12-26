@@ -110,6 +110,7 @@ DOMAIN-SUFFIX, labs.google.com
 DOMAIN-SUFFIX, flow.google
 DOMAIN-SUFFIX, opal.google
 DOMAIN-SUFFIX, antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 
 # Anthropic Claude
 DOMAIN-SUFFIX, anthropic.com
